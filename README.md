@@ -12,7 +12,7 @@
 
 ## 👨‍💻 Men haqimda
 
-- 🎓 Andijon davlat texnika instituti, **sun'iy intellekt** yo'nalishi
+- 🎓 Andijon davlat texnika instituti, **** yo'nalishi
 - 🔭 Hozir: AI va veb-dasturlash bo'yicha o'rganish
 - 🌱 Qiziqishlar: sun'iy intellekt, veb-saytlar, 3D survival o'yinlar
 - 📫 [GitHub profilim](https://github.com/Temurbek-Abduvaliyev)
