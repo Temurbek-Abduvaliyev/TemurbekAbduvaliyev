@@ -20,7 +20,7 @@
 ## 🛠 Texnologiyalar
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,vscode&perline=7" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,c++,git,github,vscode&perline=7" alt="skills" />
 </p>
 
 ## 🏆 Yutuqlarim
