@@ -56,7 +56,6 @@
 
 <div align="center">
 
-**"Kod yozish — muammolarni hal qilish san'ati."** ✨
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=0:7b2ff7,100:00d9ff&height=120&section=footer)
 
