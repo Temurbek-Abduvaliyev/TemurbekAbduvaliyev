@@ -33,10 +33,10 @@
 
 <div align="center">
 
-<img src="certificates/gemini.jpg" width="48%" alt="Gemini Certified Educator" />
-<img src="certificates/five-million.jpg" width="48%" alt="Five Million Prompters" />
+<img src="gemini.jpg" width="48%" alt="Gemini Certified Educator" />
+<img src="five-million.jpg" width="48%" alt="Five Million Prompters" />
 
-<img src="certificates/olimpiada.jpg" width="60%" alt="Olimpiada natijasi" />
+<img src="olimpiada.jpg" width="60%" alt="Olimpiada natijasi" />
 
 </div>
 
