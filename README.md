@@ -1,12 +1,26 @@
 <div align="center">
 
+  
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00d9ff,100:7b2ff7&height=260&section=header&text=Temurbek%20Abduvaliyev&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Sun%27iy%20intellekt%20talabasi%20%7C%20ADTI&descAlignY=60&descSize=20" alt="header" />
 
+
+
+
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2500&pause=700&color=00D9FF&center=true&vCenter=true&width=900&multiline=true&repeat=true&lines=%F0%9F%A4%96+Sun%27iy+intellekt+talabasi;%F0%9F%90%8D+Python+%7C+AI+%7C+Veb-dasturlash;%F0%9F%9A%80+Yangi+loyihalar+ustida+ishlayman;%F0%9F%A7%A0+Gemini+Certified+Educator)](https://git.io/typing-svg)
+
+
+
+
+
 
 ![Visitors](https://komarev.com/ghpvc/?username=Temurbek-Abduvaliyev&label=Profil+ko%27rishlari&color=00d9ff&style=for-the-badge&logo=github)
 
 </div>
+
+
+
+
 
 ---
 
